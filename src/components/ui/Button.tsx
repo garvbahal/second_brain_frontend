@@ -11,12 +11,12 @@ export interface ButtonProps {
 
 const variantStyles = {
     //prettier-ignore
-    "primary": "bg-purple-600 text-white",
+    "primary": "bg-purple-600 text-white hover:bg-purple-500",
     //prettier-ignore
-    "secondary": "bg-purple-300 text-purple-600",
+    "secondary": "bg-purple-300 text-purple-600 hover:bg-blue-300 hover:text-white",
 };
 
-const defaultStyles = "flex cursor-pointer gap-2 items-center";
+const defaultStyles = "flex cursor-pointer gap-2 items-center font-normal";
 
 const sizeStyles = {
     //prettier-ignore
