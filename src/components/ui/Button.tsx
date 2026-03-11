@@ -6,7 +6,8 @@ export interface ButtonProps {
     text: string;
     startIcon?: ReactElement;
     endIcon?: ReactElement;
-    onClick: () => void;
+    onClick?: () => void;
+    fullWidth?: boolean;
 }
 
 const variantStyles = {
@@ -30,7 +31,8 @@ const sizeStyles = {
 export const Button = (props: ButtonProps) => {
     return (
         <button
-            className={`${variantStyles[props.variant]} ${defaultStyles} ${sizeStyles[props.size]}`}
+            className={`${variantStyles[props.variant]} ${defaultStyles} ${sizeStyles[props.size]} ${props.fullWidth ? "w-full flex justify-center items-center" : ""}`}
+            onClick={props.onClick}
         >
             {props.startIcon}
             {props.text} {props.endIcon}
